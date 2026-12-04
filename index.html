@@ -1,0 +1,73 @@
+<!-- Parte de Mirko Rafaele - grupo 5 -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Doomsday - Estreno Oficial | Inicio</title>
+  <!-- CSS propio del sitio -->
+  <link rel="stylesheet" href="css/estilos.css" />
+  <!-- SweetAlert2 plugin -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/sweetalert2@11/dist/sweetalert2.min.css" />
+</head>
+<body>
+  <!-- Cabecera y menú compartido del sitio -->
+  <header class="cabecera-sitio">
+    <div class="contenedor-principal">
+      <a href="index.html" class="marca-sitio">DOOMSDAY // ESTRENO</a>
+      <nav class="menu-principal">
+        <a href="index.html" class="activo">Inicio</a>
+        <a href="personajes.html">Personajes</a>
+        <a href="preventa.html">Preventa</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="contenedor-principal">
+    <!-- Tráiler de la peli -->
+    <section class="bloque-hero">
+      <h1>DOOMSDAY: El Estreno de Diciembre</h1>
+      <p class="adelanto-texto">
+        Adelanto oficial: la batalla comienza este mes en cines. Prepárate para ver el tráiler,
+        revisar la cuenta regresiva y asegurar tus entradas.
+      </p>
+      <div class="caja-video">
+        <video controls preload="metadata">
+          <source src="img/trailerdoom.mp4" type="video/mp4" />
+          Tu navegador no soporta la reproducción de video HTML5.
+        </video>
+      </div>
+    </section>
+
+    <!-- Cuenta regresiva al estreno -->
+    <section class="bloque-contador">
+      <h2>Cuenta regresiva para el estreno</h2>
+      <div id="contador-estreno" class="reloj-estreno">Cargando contador...</div>
+      <button type="button" id="btn-alerta-estreno" class="boton-accion">
+        Ver aviso de estreno
+      </button>
+    </section>
+
+    <!-- Referencias de video -->
+    <section class="bloque-referencias">
+      <h2>Referencias</h2>
+      <p>
+        Marvel Studios. (2026). <em>Avengers: Doomsday – Official teaser/trailer</em> [Video]. YouTube. https://www.youtube.com/watch?v=NzsDtHCdhGc
+      </p>
+    </section>
+  </main>
+
+  <footer class="pie-sitio">
+    <div class="contenedor-principal">
+      <p>Proyecto PA4 - Diseño y Desarrollo Web | Grupo 5</p>
+    </div>
+  </footer>
+
+  <!-- 1. jQuery cargado primero -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <!-- 2. Plugin cargado después de jQuery -->
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11/dist/sweetalert2.all.min.js"></script>
+  <!-- 3. Archivo JS propio comentado, activando dentro de $(document).ready() -->
+  <script src="js/script.js"></script>
+</body>
+</html>
