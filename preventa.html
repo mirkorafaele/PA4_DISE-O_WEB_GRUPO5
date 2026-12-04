@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Doom - Preventa y Horarios</title>
+  <link rel="stylesheet" href="css/estilos.css" />
+</head>
+<body>
+  <!-- Cabecera compartida -->
+  <header class="cabecera-sitio">
+    <div class="contenedor-principal">
+      <a href="index.html" class="marca-sitio">DOOM // ESTRENO</a>
+      <nav class="menu-principal">
+        <a href="index.html">Inicio</a>
+        <a href="personajes.html">Personajes</a>
+        <a href="preventa.html" class="activo">Preventa</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="contenedor-principal">
+    <section class="bloque-hero">
+      <h1>Preventa Exclusiva para el Estreno</h1>
+      <p class="adelanto-texto">
+        Reserva tus entradas antes de que se agoten para las funciones de medianoche y formatos IMAX 3D.
+      </p>
+    </section>
+
+    <!-- Tabla de Horarios con CSS propio -->
+    <section class="bloque-contador">
+      <h2>Funciones y Horarios Disponibles</h2>
+      <div class="caja-tabla-propia">
+        <table class="tabla-custom">
+          <thead>
+            <tr>
+              <th>Cine / Cadena</th>
+              <th>Formato</th>
+              <th>Fecha</th>
+              <th>Horarios</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Cineplanet Puruchuco</td>
+              <td>IMAX 3D Laser</td>
+              <td>18 de Diciembre</td>
+              <td><span class="etiqueta-hora">19:00</span> <span class="etiqueta-hora">22:15</span></td>
+            </tr>
+            <tr>
+              <td>Cinemark Santa Anita</td>
+              <td>XD Subtitulada</td>
+              <td>18 de Diciembre</td>
+              <td><span class="etiqueta-hora">18:30</span> <span class="etiqueta-hora">21:45</span></td>
+            </tr>
+            <tr>
+              <td>Cinepolis Mall del Sur</td>
+              <td>Macro XE 2D</td>
+              <td>19 de Diciembre</td>
+              <td><span class="etiqueta-hora">16:00</span> <span class="etiqueta-hora">20:00</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Formulario de Registro / Reserva -->
+    <section class="bloque-hero">
+      <h2>Registro de Preventa</h2>
+      <form class="formulario-preventa" onsubmit="event.preventDefault(); alert('¡Registro exitoso! Te notificaremos al abrir la preventa.');">
+        <div class="grupo-formulario">
+          <label for="nombre">Nombre Completo:</label>
+          <input type="text" id="nombre" placeholder="Ej. Juan Ramirez" required />
+        </div>
+        <div class="grupo-formulario">
+          <label for="correo">Correo Electrónico:</label>
+          <input type="email" id="correo" placeholder="correo@ejemplo.com" required />
+        </div>
+        <div class="grupo-formulario">
+          <label for="cine">Selecciona tu Cine Preferido:</label>
+          <select id="cine" required>
+            <option value="">-- Seleccionar --</option>
+            <option value="puruchuco">Cineplanet Puruchuco</option>
+            <option value="santa-anita">Cinemark Santa Anita</option>
+            <option value="mall-del-sur">Cinepolis Mall del Sur</option>
+          </select>
+        </div>
+        <button type="submit" class="boton-accion">Notificarme para Preventa</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="pie-sitio">
+    <div class="contenedor-principal">
+      <p>Proyecto PA4 - Diseño y Desarrollo Web | Grupo 5</p>
+    </div>
+  </footer>
+</body>
+</html>
