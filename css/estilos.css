@@ -145,7 +145,83 @@ body {
 .boton-accion:hover {
   background-color: var(--verde-oscuro);
 }
+/*Estilos para Preventa y tablas personalizadas*/ 
+.caja-tabla-propia {
+ overflow-x: auto;
+ margin-top: 15px;
+}
 
-/* =========================================================
-   Estilos propios para personajes.html y preventa.html
-   ========================================================= */
+.tabla-custom {
+ width: 100%;
+ border-collapse: collapse;
+ margin-top: 10px;
+ background-color: #0b100d;
+}
+
+.tabla-custom th,
+.tabla-custom td {
+ padding: 12px 15px;
+ text-align: left;
+ border-bottom: 1px solid var(--borde-sutil);
+}
+
+.tabla-custom th {
+ background-color: var(--verde-oscuro);
+ color: var(--verde-acento);
+ border-bottom: 2px solid var(--dorado-doom);
+}
+
+.etiqueta-hora {
+ background-color: var(--verde-humo);
+ color: #ecfdf5;
+ border: 1px solid rgba(52, 211, 153, 0.35);
+ padding: 4px 8px;
+ border-radius: 4px;
+ font-size: 0.9rem;
+ margin-right: 5px;
+ display: inline-block;
+ margin-bottom: 4px;
+}
+
+.formulario-preventa {
+ display: flex;
+ flex-direction: column;
+ gap: 16px;
+ margin-top: 15px;
+}
+
+.grupo-formulario {
+ display: flex;
+ flex-direction: column;
+ gap: 6px;
+}
+
+.grupo-formulario label {
+ font-weight: bold;
+ color: var(--acero);
+}
+
+.grupo-formulario input,
+.grupo-formulario select {
+ padding: 10px;
+ border-radius: 5px;
+ border: 1px solid var(--borde-sutil);
+ background-color: #090e0b;
+ color: #f8fafc;
+ font-size: 1rem;
+}
+
+.grupo-formulario input:focus,
+.grupo-formulario select:focus {
+ outline: none;
+ border-color: var(--verde-acento);
+}
+
+.pie-sitio {
+ margin-top: 40px;
+ background-color: var(--bg-cabecera);
+ border-top: 1px solid var(--borde-sutil);
+ padding: 18px 0;
+ text-align: center;
+ color: var(--acero-tenue);
+}
